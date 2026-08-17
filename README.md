@@ -1,3 +1,5 @@
+<img width="1366" height="687" alt="image" src="https://github.com/user-attachments/assets/1bc977e8-ea96-4377-9bfa-64bc9e4f6f1a" />
+
 # Parqueadero Inteligente UTEQ
 
 Aplicación web que simula el funcionamiento de un estacionamiento inteligente
